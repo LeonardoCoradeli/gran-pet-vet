@@ -1,0 +1,150 @@
+:root {
+  --brand-primary: #15803D;
+  --brand-primary-dark: #166534;
+  --brand-accent: #EAB338;
+  --brand-dark: #12291C;
+  --brand-soft: #F0FDF4;
+  --wa-green: #1E9E52;
+  --wa-green-hover: #167E41;
+  --text-main: #1E293B;
+  --text-muted: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+.navbar-modern {
+  background-color: var(--brand-dark) !important;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.16);
+}
+
+.navbar-modern .nav-link {
+  color: #E2E8F0 !important;
+  font-weight: 600;
+}
+
+.navbar-modern .nav-link:hover {
+  color: var(--brand-accent) !important;
+}
+
+.hero-modern {
+  background: linear-gradient(135deg, var(--brand-dark) 0%, #193A27 65%, var(--brand-primary-dark) 100%);
+  color: #FFFFFF;
+}
+
+.hero-modern-img {
+  width: 100%;
+  max-height: 390px;
+  object-fit: cover;
+  border-radius: 16px;
+  border: 3px solid rgba(255, 255, 255, 0.15);
+}
+
+.feature-icon-modern {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background-color: var(--brand-primary);
+  color: #FFFFFF;
+  font-size: 1.35rem;
+  margin-bottom: 0.9rem;
+}
+
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.btn-accent:hover {
+  background-color: #CA9A2A;
+  border-color: #CA9A2A;
+  color: var(--brand-dark);
+}
+
+.btn-whatsapp {
+  background-color: var(--wa-green) !important;
+  border-color: var(--wa-green) !important;
+  color: #FFFFFF !important;
+  font-weight: 700;
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--wa-green-hover) !important;
+  border-color: var(--wa-green-hover) !important;
+  color: #FFFFFF !important;
+}
+
+.pillar-card img {
+  height: 210px;
+  width: 100%;
+  object-fit: cover;
+}
+
+.agendamento-box {
+  background: #FFFFFF;
+  border: 1px solid #DCFCE7;
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: 0 8px 24px rgba(18, 41, 28, 0.06);
+}
+
+.clinic-form label {
+  font-weight: 700;
+  font-size: 0.875rem;
+  color: var(--brand-dark);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.clinic-form .form-control,
+.clinic-form .form-select {
+  background-color: #FFFFFF !important;
+  border: 1.5px solid #CBD5E1 !important;
+  border-radius: 8px !important;
+  color: var(--text-main) !important;
+  padding: 0.65rem 0.85rem;
+}
+
+.clinic-form .form-control:focus,
+.clinic-form .form-select:focus {
+  border-color: var(--brand-primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(21, 128, 61, 0.16) !important;
+}
+
+.footer-clinic {
+  background-color: var(--brand-dark);
+  color: #E2E8F0;
+  padding: 2.35rem 0 1.4rem;
+}
+
+.footer-clinic h5 {
+  color: var(--brand-accent);
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-clinic a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.footer-clinic a:hover {
+  color: var(--brand-accent);
+}

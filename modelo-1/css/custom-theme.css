@@ -1,0 +1,235 @@
+:root {
+  --brand-primary: #15803D;
+  --brand-primary-dark: #166534;
+  --brand-accent: #EAB338;
+  --brand-dark: #12291C;
+  --brand-soft: #F0FDF4;
+  --wa-green: #1E9E52;
+  --wa-green-hover: #167E41;
+  --text-main: #1E293B;
+  --text-muted: #475569;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Poppins', 'Segoe UI', Roboto, sans-serif;
+  color: var(--text-main);
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 86px;
+}
+
+.topbar-clinic {
+  background-color: var(--brand-dark);
+  color: #F8FAFC;
+  font-size: 0.85rem;
+}
+
+.topbar-clinic a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.topbar-clinic a:hover {
+  color: var(--brand-accent);
+}
+
+.navbar-store {
+  background-color: #FFFFFF !important;
+  border-bottom: 1px solid #DCFCE7;
+  box-shadow: 0 4px 18px rgba(18, 41, 28, 0.06);
+  z-index: 1030;
+}
+
+.navbar-store .nav-link {
+  color: var(--brand-dark) !important;
+  font-weight: 600;
+  font-size: 0.94rem;
+}
+
+.navbar-store .nav-link:hover {
+  color: var(--brand-primary) !important;
+}
+
+.btn-brand {
+  background-color: var(--brand-primary);
+  border-color: var(--brand-primary);
+  color: #FFFFFF;
+  font-weight: 600;
+}
+
+.btn-brand:hover {
+  background-color: var(--brand-primary-dark);
+  border-color: var(--brand-primary-dark);
+  color: #FFFFFF;
+}
+
+.btn-accent {
+  background-color: var(--brand-accent);
+  border-color: var(--brand-accent);
+  color: var(--brand-dark);
+  font-weight: 700;
+}
+
+.btn-accent:hover {
+  background-color: #CA9A2A;
+  border-color: #CA9A2A;
+  color: var(--brand-dark);
+}
+
+.btn-whatsapp {
+  background-color: var(--wa-green) !important;
+  border-color: var(--wa-green) !important;
+  color: #FFFFFF !important;
+  font-weight: 600;
+}
+
+.btn-whatsapp:hover {
+  background-color: var(--wa-green-hover) !important;
+  border-color: var(--wa-green-hover) !important;
+  color: #FFFFFF !important;
+}
+
+/* Hero com overlay escuro legivel */
+.hero-store {
+  position: relative;
+  background: linear-gradient(100deg, rgba(18, 41, 28, 0.90) 0%, rgba(18, 41, 28, 0.72) 55%, rgba(21, 128, 61, 0.45) 100%), url('../images/bg_1.jpg') center/cover no-repeat;
+  color: #FFFFFF;
+  padding: 5.5rem 0;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(234, 179, 56, 0.2);
+  border: 1px solid rgba(234, 179, 56, 0.65);
+  color: #FEF08A;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.section-tag {
+  display: inline-block;
+  color: var(--brand-primary);
+  font-weight: 700;
+  font-size: 0.84rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.4rem;
+}
+
+/* Cards de servicos clinicos */
+.clinic-card {
+  background: #FFFFFF;
+  border: 1px solid #E2E8F0;
+  border-radius: 14px;
+  padding: 1.5rem;
+  height: 100%;
+  box-shadow: 0 6px 20px rgba(18, 41, 28, 0.05);
+}
+
+.clinic-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  background-color: var(--brand-soft);
+  color: var(--brand-primary);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  margin-bottom: 1rem;
+}
+
+/* Vitrine Casa Veterinaria */
+.store-band {
+  background-color: var(--brand-soft);
+}
+
+.product-card {
+  background: #FFFFFF;
+  border: 1px solid #DCFCE7;
+  border-radius: 16px;
+  padding: 1.5rem 1.25rem;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  box-shadow: 0 8px 24px rgba(18, 41, 28, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+}
+
+.product-card img {
+  height: 180px;
+  width: 100%;
+  object-fit: contain;
+  margin-bottom: 1rem;
+}
+
+/* Agendamento */
+.agendamento-box {
+  background: #FFFFFF;
+  border: 1px solid #DCFCE7;
+  border-radius: 14px;
+  padding: 1.75rem;
+  box-shadow: 0 8px 24px rgba(18, 41, 28, 0.06);
+}
+
+.clinic-form label {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--brand-dark);
+  margin-bottom: 0.35rem;
+  display: block;
+}
+
+.clinic-form .form-control,
+.clinic-form .form-select {
+  background-color: #FFFFFF !important;
+  border: 1.5px solid #CBD5E1 !important;
+  border-radius: 8px !important;
+  color: var(--text-main) !important;
+  padding: 0.65rem 0.85rem;
+}
+
+.clinic-form .form-control:focus,
+.clinic-form .form-select:focus {
+  border-color: var(--brand-primary) !important;
+  box-shadow: 0 0 0 0.2rem rgba(21, 128, 61, 0.16) !important;
+}
+
+/* Footer compacto escuro */
+.footer-clinic {
+  background-color: var(--brand-dark);
+  color: #E2E8F0;
+  padding: 2.35rem 0 1.4rem;
+}
+
+.footer-clinic h5 {
+  color: var(--brand-accent);
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.footer-clinic a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+.footer-clinic a:hover {
+  color: var(--brand-accent);
+}
