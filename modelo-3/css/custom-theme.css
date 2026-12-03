@@ -12,12 +12,15 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
   font-family: 'Plus Jakarta Sans', 'Segoe UI', Roboto, sans-serif;
   color: var(--text-main);
   overflow-x: hidden;
+  max-width: 100%;
 }
 
 section[id] {
@@ -161,4 +164,32 @@ header.masthead-gran {
 .footer-clinic a {
   color: var(--brand-accent);
   text-decoration: none;
+}
+
+#mainNav.navbar-agency .navbar-toggler {
+  border: 1.5px solid rgba(255, 255, 255, 0.45) !important;
+  color: #FFFFFF !important;
+  border-radius: 8px;
+  padding: 6px 10px !important;
+}
+
+@media (max-width: 767.98px) {
+  header.masthead-gran {
+    padding-top: 6rem;
+    padding-bottom: 3.25rem;
+  }
+  header.masthead-gran h1 {
+    font-size: clamp(1.7rem, 6.2vw, 2.25rem) !important;
+    line-height: 1.2 !important;
+  }
+  header.masthead-gran p.lead {
+    font-size: 0.96rem !important;
+  }
+  .py-5 {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+  .agency-box-light {
+    padding: 1.25rem;
+  }
 }

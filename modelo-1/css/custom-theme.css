@@ -12,12 +12,15 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  max-width: 100%;
 }
 
 body {
   font-family: 'Poppins', 'Segoe UI', Roboto, sans-serif;
   color: var(--text-main);
   overflow-x: hidden;
+  max-width: 100%;
 }
 
 section[id] {
@@ -232,4 +235,35 @@ section[id] {
 
 .footer-clinic a:hover {
   color: var(--brand-accent);
+}
+
+@media (max-width: 767.98px) {
+  .hero-store {
+    padding: 3rem 0;
+    text-align: center;
+  }
+  .hero-store h1 {
+    font-size: clamp(1.65rem, 6vw, 2.2rem) !important;
+    line-height: 1.22 !important;
+  }
+  .hero-store p.lead {
+    font-size: 0.96rem !important;
+  }
+  .hero-store .d-flex.flex-wrap {
+    justify-content: center;
+  }
+  .hero-badge {
+    font-size: 0.78rem;
+    padding: 5px 12px;
+  }
+  .py-5 {
+    padding-top: 2.5rem !important;
+    padding-bottom: 2.5rem !important;
+  }
+  .product-card img {
+    height: 145px;
+  }
+  .agendamento-box {
+    padding: 1.25rem;
+  }
 }
