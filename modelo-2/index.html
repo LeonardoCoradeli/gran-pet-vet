@@ -16,7 +16,7 @@
   <link href="css/custom-theme.css" rel="stylesheet">
 </head>
 
-<body class="d-flex flex-column min-vh-100">
+<body>
   <!-- Navbar Sticky Escura -->
   <nav class="navbar navbar-expand-lg navbar-dark sticky-top navbar-modern py-2">
     <div class="container">
@@ -295,10 +295,12 @@
           var target = document.querySelector(id);
           if (!target) return;
           e.preventDefault();
-          var nav = document.querySelector('.navbar-modern');
-          var offset = nav ? nav.offsetHeight + 8 : 80;
-          var top = target.getBoundingClientRect().top + window.pageYOffset - offset;
-          window.scrollTo({ top: top, behavior: 'smooth' });
+          var collapse = document.getElementById('navModern');
+          if (collapse && collapse.classList.contains('show') && window.bootstrap) {
+            var bsCollapse = bootstrap.Collapse.getInstance(collapse) || new bootstrap.Collapse(collapse, { toggle: false });
+            bsCollapse.hide();
+          }
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
         });
       });
 
